@@ -1,0 +1,14 @@
+[theme]
+# Light orange theme for ZooManager
+primaryColor = "#FF8C42"  # Vibrant orange for primary elements
+backgroundColor = "#FFF8F0"  # Very light cream/peach background
+secondaryBackgroundColor = "#FFE4CC"  # Light orange for secondary backgrounds
+textColor = "#2D2D2D"  # Dark gray for good readability
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+
+[browser]
+gatherUsageStats = false

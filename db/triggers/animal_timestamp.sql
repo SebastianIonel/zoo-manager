@@ -1,0 +1,7 @@
+CREATE OR REPLACE TRIGGER trg_animal_timestamp
+BEFORE UPDATE ON Animals
+FOR EACH ROW
+BEGIN
+    :NEW.updated_at := CURRENT_TIMESTAMP;
+END;
+/
